@@ -194,7 +194,7 @@ Our feature augmentation is task-agnostic, as it operates on the feature extract
 PØDA is released under the [Apache 2.0 license](./LICENSE).
 
 # Acknowledgement
-The code heavily borrows from this implementation of [DeepLabv3+](https://github.com/VainF/DeepLabV3Plus-Pytorch), and uses code from [CLIP](https://github.com/openai/CLIP)
+The code heavily borrows from this implementation of [DeepLabv3+](https://github.com/VainF/DeepLabV3Plus-Pytorch), and uses code from [CLIP](https://github.com/openai/CLIP). This work was funded by the European Union under grant agreement No. 101070617 (ELSA – European Lighthouse on Secure and Safe AI). 
 
 ---
 
